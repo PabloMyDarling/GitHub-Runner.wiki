@@ -4,7 +4,7 @@ For ghr to work properly, you need to give the proper types of arguments and the
 
 The arguments are:
 
-- **language:** The programming language to run the GitHub repo with.
+- **language:** The programming language to run the GitHub repo with. This can be either ``python3`` or ``html-css-js``.
 - **repo-id:** This argument is split into 3 parts, which have a "/" between them:
     - **author:** The person who made the repository
     - **name:** The name of the repository
@@ -22,6 +22,8 @@ And this is the command structure on Windows...
 ```
 python3 ghr.py {language} {author}/{name}/{branch} {main-file}
 ```
-This is the command structure in Windows because we didn't add the tool to PATH, so you can't execute it from anywhere. ***You have to execute it from the folder it's in.***
+This is the command structure in Windows because we didn't add the tool to PATH, so you can't execute it from anywhere. ***You have to execute it from the folder it's in.***  
+
+Of course, you have to replace the curly brackets according to what's in them, otherwise the tool won't work.  
 
 ***That's it!***
