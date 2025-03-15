@@ -47,4 +47,16 @@ Then, you execute the following command to clone the repository to where your wo
 git clone "https://www.github.com/PabloMyDarling/GitHub-Runner"
 ```
 
-Now you have the ghr script to use!
+Now you have the ghr script to use. All that's left if to make it executable so it's easier to run it.
+## Making ghr executable (UNIX-based systems only)
+The reason why I'm only covering how to make ghr executable in a UNIX-based operating system is because I honestly don't know how to make custom commands on Windows, and UNIX-based systems are easier to make custom commands in so...  
+
+To make the ghr script executable, you'll first have to change your working directory in the terminal to where the ghr folder is with this command...
+```
+cd path/to/ghr
+```
+Of course, you need to replace ``path/to/ghr`` with the actual path to ghr. After that, you can execute this command to make the ghr script executable once you're in its parent folder...
+```
+chmod +x ghr.py
+```
+BUT, you still can't execute the script properly, because if you did execute it with ``./ghr.py``, the operating system will assume that it's BASH code, not Python. To solve this issue, you can
