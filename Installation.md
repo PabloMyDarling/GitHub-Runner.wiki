@@ -59,4 +59,21 @@ Of course, you need to replace ``path/to/ghr`` with the actual path to ghr. Afte
 ```
 chmod +x ghr.py
 ```
-BUT, you still can't execute the script properly, because if you did execute it with ``./ghr.py``, the operating system will assume that it's BASH code, not Python. To solve this issue, you can
+BUT, you still can't execute the script properly, because if you did execute it with ``./ghr.py``, the operating system will assume that it's BASH code, not Python. To solve this issue, you need to tell the operating system with what language this should run with. Of course, we want Python, so enter the following into the terminal and copy its output...
+```
+which python3
+```
+Then, go to the ghr script and append the output to the start of the file. BUT, make sure to add ``#!`` to the start of the path.  
+
+Now, you need to move the file to the bin folder. The bin folder could be at one of the following locations:
+- ``/usr/bin/``
+- ``/usr/local/bin``
+- ``/bin``
+
+Wherever your bin is, you have to move the ghr script there with this command...
+```
+sudo mv ghr.py /usr/bin/ghr
+```
+This command moves the script to the bin and renames it to ghr.  
+
+*And now you're done! Move on to the next section of the documentation.*
