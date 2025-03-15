@@ -1,7 +1,6 @@
-# Installing ghr
-
 ghr is a very easy tool to install, and use! I actually have no idea how to upload my tool to tools like Homebrew or Chocolatey, but worry not! I'll teach you how to build it yourself with no problem.
-***
+
+## Install dependencies
 
 First are the dependencies, or the required tools for this tool to work. You'll need to download [Python3](https://www.python.org) and these following modules:  
 - colorama
@@ -26,13 +25,26 @@ python3 -m pip install colorama requests
 ```
 ...if none of the commands above worked at all  
 
-If NONE of those commands work, you should consider reinstalling [Python3](https://www.python.org), and this time tick ``Add to PATH`` if you're on Windows. But if you're on macOS, follow these steps:  
+If NONE of those commands work, you should consider reinstalling [Python3](https://www.python.org), and this time tick ``Add to PATH`` if you're on Windows.
 
-1. Start with reinstalling the package. Use a download manager to write it, or just download it through your preferred browser.
-2. Once in installation, get to the ``Installation type`` section.  
-<img width="430" alt="423107674-b580cda2-112e-47a7-8a39-75abbf7d0580" src="https://github.com/user-attachments/assets/162267d7-6167-410d-b41a-10d3c52a26f7" />
+## Install ghr itself
+To install ghr, you need to clone this repository with the ``git`` CLI, or the ``gh`` CLI, preferably the ``git`` CLI. To install the ``git`` CLI, you can enter one of the following commands depending on your operating system...
+```
+brew install git
+```
+...on macOS with Homebrew
+```
+winget install --id Git.Git -e --source winget
+```
+...on Windows with winget
+```
+sudo apt-get install git
+```
+...on Linux with apt-get  
 
-3. Once reaching ``Installation type``, click on the Customize button at the bottom.  
-<img width="430" alt="Screen Shot 2025-03-15 at 4 41 10 PM" src="https://github.com/user-attachments/assets/809816de-be11-40e8-bcfc-458e2f5a16cf" />
+Then, you execute the following command to clone the repository to where your working directory is in the terminal...
+```
+git clone "https://www.github.com/PabloMyDarling/GitHub-Runner"
+```
 
-4. A window 
+Now you have the ghr script to use!
