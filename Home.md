@@ -1,4 +1,4 @@
-# Welcome to the documentation!
+## Welcome to the documentation!
 
 This page from the GitHub page of GitHub-Runner (ghr) will teach you all about how to use the GitHub-Runner (ghr) tool for yourself.  
 
