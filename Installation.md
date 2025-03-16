@@ -1,5 +1,6 @@
-ghr is a very easy tool to install, and use! I actually have no idea how to upload my tool to tools like Homebrew or Chocolatey, but worry not! I'll teach you how to build it yourself with no problem.
+ghr is a very easy tool to install, and use! I actually have no idea how to upload my tool to tools like Homebrew or Chocolatey, so I made a little [installation script](https://github.com/PabloMyDarling/GitHub-Runner/blob/96734ade502739e7de4d2a3596d496b787818ea9/install-ghr.sh) to automate everything here. The installer requires ``git`` to be installed, so follow the steps [here](https://github.com/PabloMyDarling/GitHub-Runner/wiki/Installation#install-ghr-itself) to install it if you haven't already. And if you're on Windows, just change the extension to ``.bat``.  
 
+But if you don't prefer laziness, the following teaches you how to install it yourself.
 ## Install dependencies
 
 First are the dependencies, or the required tools for this tool to work. You'll need to download [Python3](https://www.python.org) and these following modules:  
