@@ -27,7 +27,7 @@ The ``html-css-js`` option is to run normal HTML-CSS-JS repositories. This optio
 The ``ghr`` option is just an option to configure the CLI. But really, there's no other option for this option other than ``setup`` which creates a folder in your Documents to use to run these repositories. And yes, you'll need to run ``python -m ghr ghr setup`` before using this tool at all, or just create a folder called "``ghr``" in your Documents folder.  
 
 ## Error handling
-This section will teach you how to fix all errors or drawbacks.
+This section will teach you how to fix all known errors or drawbacks.
 ### WARN: ghr is out-of-date!
 This means that the ghr version you're running doesn't match the version on GitHub. To fix this, enter the following:
 ```ps1
