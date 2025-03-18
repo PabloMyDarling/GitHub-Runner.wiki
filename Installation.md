@@ -9,4 +9,4 @@ python3 -m pip install ghr
 The simplified command is the same as the command on top, but you can remove ``python -m`` if you'd like.  
 If the simplified command didn't work, replace ``pip`` with ``pip3``.  
 
-If you'd like to see the code for this script, you can see it on the ``[<> Code](https://github.com/PabloMyDarling/GitHub-Runner)`` section of this GitHub page.
+If you'd like to see the code for this script, you can see it on the ***[<> Code](https://github.com/PabloMyDarling/GitHub-Runner)*** section of this GitHub page.
