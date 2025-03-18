@@ -12,7 +12,7 @@ ghr's main arguments are the following:
 - **language:** *The language you want to run the repository in.*
 - **repo-owner:** *The owner of the repository you want to run.*
 - **repo-name:** *The name of the repository you want to run.*
-- **branch-to-ran:** *The branch of the repository you want to run.*
+- **branch-to-run:** *The branch of the repository you want to run.*
 - **main-file:** *The file you want to run from the repository.*  
 
 The options for ``language`` are:
